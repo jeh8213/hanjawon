@@ -337,6 +337,36 @@ ul {
     height: 100%;
 }
 
+.image-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.image-item {
+    width: 90%;
+    max-width: 900px;
+    margin: 0;
+}
+
+.image-title {
+    margin: 0 0 8px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 18px;
+    color: var(--color-text);
+}
+
+.image-item img {
+    width: 100%;
+    height: auto;
+}
+
+.reference img {
+    width: 100%;
+    max-width: 534px;
+}
+
 /* Side-by-side video rows (used for cut-downs with vertical + horizontal videos).
    justify-content: flex-start so the left edge of the first video always
    aligns with the left edge of the subtitle above it. */
@@ -453,6 +483,19 @@ ul {
     align-items: flex-start;
     gap: 16px;
     padding-bottom: 16px;
+}
+
+.concept-image-pair {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.concept-image-pair img {
+    width: auto;
+    height: min(250px, 48vw);
+    min-width: 0;
+    object-fit: contain;
 }
 
 /* Make every image fill its grid cell so all items in a row are the same width.
@@ -765,6 +808,10 @@ ul {
     .fragrantmemory, .ddalpodo, .boki, .showreel-section, .thesyntaxoflove, .gabspromo {
         padding: 20px;
         margin-top: 80px;
+    }
+
+    .image-item {
+        width: 100%;
     }
 
     /* --- Force ALL images to fit their container --- */
