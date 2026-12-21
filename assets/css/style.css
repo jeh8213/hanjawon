@@ -352,8 +352,9 @@ ul {
 
 .image-title {
     margin: 0 0 8px;
-    font-family: 'Outfit', sans-serif;
+    font-family: 'Switzer', sans-serif;
     font-size: 18px;
+    font-weight: 700;
     color: var(--color-text);
 }
 
